@@ -1,0 +1,175 @@
+<!doctype html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Daily Esports News</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css">
+	<script src="js/mobile.js" type="text/javascript"></script>
+</head>
+<body>
+	<div id="page">
+		<div id="header">
+			<div>
+				<a href="index.html" class="logo"><img src="images/esports-gaming-logo-icon-clipart-15.png" alt="">
+					<div class="logo_title">Esports News</div>
+				</a>
+				<ul id="navigation">
+					<li class="selected">
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li class="menu">
+						<a href="projects.html">Album</a>
+						<ul class="primary">
+							<li>
+								<a href="proj1.html">special</a>
+							</li>
+						</ul>
+					</li>
+					<li class="menu">
+						<a href="blog.html">News</a>
+						<ul class="secondary">
+							<li>
+								<a href="singlepost.html">Viral news</a>
+							</li>
+						</ul>
+					</li>
+					<li>
+						<a href="contact.html">Contact</a>
+					</li>
+					<li>
+						<a href="https://freewebsitetemplates.com/preview/space-science/index.html">Original</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div id="body" class="home">
+			<div id="welcome-modal" class="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-modal-title">
+				<div class="welcome-modal__content">
+					<h4 id="welcome-modal-title">Welcome to Amgalan Bilguun's Website</h4>
+					<button type="button" class="welcome-modal__close" aria-label="Close welcome message">Close</button>
+				</div>
+			</div>
+			<div class="header">
+				<div>
+					<img src="images/bloodseeker.png" alt="" class="satellite">
+					<h1>AMGALAN BILGUUN</h1>
+					<h2>DAILY ESPORTS NEWS</h2>
+					<a href="blog.html" class="more">Explore More</a>
+					<h3>TOP NEWS</h3>
+					<ul>
+						<li>
+							<a href="blog.html"><img src="images/1747073977126_resized.png" alt=""></a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/4611524-1888875547.webp" alt=""></a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/cover_b8d921b505.webp" alt=""></a>
+						</li>
+						<li>
+							<a href="blog.html"><img src="images/Olympic-Esports-Series-2.jpg" alt=""></a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="body">
+				<div>
+					<h1>My goal</h1>
+					<p>To give you guys the latest news as soon as possible, so you can be updated and understand what's happening around the Esports World.</p>
+				</div>
+			</div>
+			<div class="footer">
+				<div>
+					<ul>
+						<li>
+							<h1>INTERESTING Photo</h1>
+								<a style="margin-bottom: 50px;" href="projects.html"><img style="width: 100%; height: 100%;" src="images/steelseries-20-years-in-esports.jpg" ><span></span>
+							</a>
+						</li>
+						<li>
+							<h1>LATEST NEWS</h1>
+							<ul>
+								<li>
+									<a href="blog.html"><img style="width: 100px; height: 100px;" src="images/Manchester-City-Esports-Rocket-League-2025.jpg.webp" alt=""></a>
+									<h1>Manchester City enter Rocket League Esports</h1>
+									<span>December 5, 2025</span>
+									<a href="blog.html" class="more">Explore More</a>
+								</li>
+								<li>
+									<a href="blog.html"><img style="width: 100px; height: 100px;" src="images/fortnite-1m-mobile-series-launch.jpg.webp" alt=""></a>
+									<h1>Fortnite discover $1m Mobile Series details</h1>
+									<span>December 3, 2025</span>
+									<a href="blog.html" class="more">Explore More</a>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div id="footer">
+			<div class="connect">
+				<div>
+					<h1>JOIN WITH ME</h1>
+						<div class="social-icons">
+							<a href="https://www.facebook.com/temuulen.amgalan11" class="icon">
+								<img src="images/2021_Facebook_icon.svg.webp" alt="Facebook">
+							</a>
+							<a href="https://www.instagram.com/billgvn_/" class="icon">
+								<img src="images/Instagram_icon.png.webp" alt="Instagram">
+							</a>
+						</div>
+				</div>
+			</div>
+			<div class="footnote">
+				<div>
+					<p>&copy; 24229511 AMGALAN BILGUUN </p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script>
+	(function () {
+		var existingOnload = window.onload;
+		var modal = document.getElementById('welcome-modal');
+		var closeButton = modal ? modal.querySelector('.welcome-modal__close') : null;
+
+		function hideModal() {
+			if (modal) {
+				modal.classList.remove('is-open');
+			}
+		}
+
+		function showModal() {
+			if (modal) {
+				modal.classList.add('is-open');
+			}
+		}
+
+		if (modal) {
+			modal.addEventListener('click', function (event) {
+				if (event.target === modal) {
+					hideModal();
+				}
+			});
+		}
+		if (closeButton) {
+			closeButton.addEventListener('click', hideModal);
+		}
+
+		window.onload = function () {
+			if (typeof existingOnload === 'function') {
+				existingOnload();
+			}
+			showModal();
+		};
+	})();
+	</script>
+</body>
+</html>
